@@ -12,6 +12,10 @@ https://dotnet.microsoft.com/download/dotnet-core
 
 https://github.com/jbogard/MediatR
 
+### Swagger
+
+https://swagger.io/
+
 ## Database
 ### MongoDB
 
