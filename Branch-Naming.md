@@ -7,4 +7,5 @@ Full branch-naming is as follows:
 - Livestock feature-related changes will be prefixed with `livestock/SUBAPI-{issue number}`.
 - Cycle feature-related changes will be prefixed with `cycle/SUBAPI-{issue number}`.
 - User feature-related changes will be prefixed with `user/SUBAPI-{issue number}`.
+- Authentication feature-related changes will be prefixed with `auth/SUBAPI-{issue number}`.
 - Osmosis feature-related changes will be prefixed with `osmosis/SUBAPI-{issue number}`.
