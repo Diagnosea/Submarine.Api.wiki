@@ -9,3 +9,4 @@ Full branch-naming is as follows:
 - User feature-related changes will be prefixed with `user/SUBAPI-{issue number}`.
 - Authentication feature-related changes will be prefixed with `auth/SUBAPI-{issue number}`.
 - Osmosis feature-related changes will be prefixed with `osmosis/SUBAPI-{issue number}`.
+- Licensing feature-related changes will be prefixed with `licensing/SUBAPI-{issue-number}`.
