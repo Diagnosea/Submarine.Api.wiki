@@ -56,6 +56,7 @@ Needing description.
 **Challenges**
 - Subquerying concept when you have complex operations you don't want to keep repeating queries for. Added Instructor concept.
 - Don't want to use Queries/Commands in API layer so instead use DTOs and keep MediatR concentrated in those instructors.
+- Finding a common way to initialise the queries/commands in the individual domain libraries.
 
 ### Data Access by MongoDB Driver
 Needing description.
