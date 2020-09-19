@@ -12,23 +12,50 @@ Used to provide a presentation layer with an MVC-style layout that enables you t
 ### Swagger via Swashbuckle.NET
 Provide a generated set of documentation for all the available endpoint; allowing you to authorize through the provided UI and send your own requests. With enough tinkering, you can use summary XML comments to appear, add various examples for the many responses, and even remove customise the documentation programmatically.
 
+### Authentication via JWT
+Needing description.
+
+**Challenges**
+List challenges you faced here.
+
 ### JSON Serialization/Deserialization via JSON.NET (Newtonsoft)
 Though I would've preferred to use Microsoft's own `System.Text.Json` library, it does not fully support serializing dictionary keys deep enough to handle model state and it will [will require investigation in the near future](https://github.com/Diagnosea/Submarine.Api/issues/113). 
+
+**Challenges**
+List challenges you faced here.
 
 ### Dependency Injection via Microsoft Extension
 Needing description.
 
+**Challenges**
+List challenges you faced here.
+
 ### Domain Abstractions via MediatR
 Needing description.
+
+**Challenges**
+List challenges you faced here.
 
 ### Data Access by MongoDB Driver
 Needing description.
 
+**Challenges**
+List challenges you faced here.
+
 ### Testing via NUnit
 Used to capture testing units for integration and unit tests. It often involves setting up some form of the test fixture, so its place in this milestone is mostly finding a middle ground when you've got various types of tests running asynchronously.
+
+**Challenges**
+List challenges you faced here.
 
 ### Mocking via Moq
 Needing description.
 
+**Challenges**
+List challenges you faced here.
+
 ### Testing MongoDB via Mongo2Go
 Needing description.
+
+**Challenges**
+List challenges you faced here.
