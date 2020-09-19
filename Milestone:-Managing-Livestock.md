@@ -33,15 +33,19 @@ Needing description.
 
 **Challenges**
 
-- Initially your field names are serialized in PascalCase. You need to add the `CamelCaseNamingStrategy` to your setup.
 - Having to create another set of settings for ExceptionHandlingMiddleware.
 - Finding a way to validate if the JWT is valid for a particular resource.
 
-### JSON Serialization/Deserialization via JSON.NET (Newtonsoft)
+### JSON Serialization/Deserialization via Newtonsoft
 
 <img src="https://github.com/JamesNK/Newtonsoft.Json/raw/master/Doc/icons/logo.jpg" height="100" alt=".NET Core Logo" />
 
 Though I would've preferred to use Microsoft's own `System.Text.Json` library, it does not fully support serializing dictionary keys deep enough to handle model state and it will [will require investigation in the near future](https://github.com/Diagnosea/Submarine.Api/issues/113). 
+
+**Challenges**
+
+- Having to use Newtonsoft because System.Text.Json isn't up to date.
+- Initially your field names are serialized in PascalCase. You need to add the `CamelCaseNamingStrategy` to your setup.
 
 ### Dependency Injection via Microsoft Extension
 Needing description.
