@@ -7,9 +7,6 @@ We currently expect to have several projects covered by this particular mileston
 Set up parts of the stack such as:
 
 ### API-First REST via ASP.NET Core (Web API/MVC)
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/.NET_Core_Logo.svg" height="100" alt=".NET Core Logo" />
-
 Used to provide a presentation layer with an MVC-style layout that enables you to easily create new endpoints, accept request data in a variety of ways, and a dependency injection container for loading up all your services.
 
 **Challenges**
@@ -17,18 +14,9 @@ Used to provide a presentation layer with an MVC-style layout that enables you t
 
 
 ### Swagger via Swashbuckle.NET
-
-<img src="https://static1.smartbear.co/swagger/media/assets/images/swagger_logo.svg" height="100" alt=".NET Core Logo" />
-
-
 Provide a generated set of documentation for all the available endpoint; allowing you to authorize through the provided UI and send your own requests. With enough tinkering, you can use summary XML comments to appear, add various examples for the many responses, and even remove customise the documentation programmatically.
 
-``
-
 ### Authentication via JWT
-
-<img src="https://logodix.com/logo/1989600.png" height="100" alt=".NET Core Logo" />
-
 Needing description.
 
 **Challenges**
@@ -37,9 +25,6 @@ Needing description.
 - Finding a way to validate if the JWT is valid for a particular resource.
 
 ### JSON Serialization/Deserialization via Newtonsoft
-
-<img src="https://github.com/JamesNK/Newtonsoft.Json/raw/master/Doc/icons/logo.jpg" height="100" alt=".NET Core Logo" />
-
 Though I would've preferred to use Microsoft's own `System.Text.Json` library, it does not fully support serializing dictionary keys deep enough to handle model state and it will [will require investigation in the near future](https://github.com/Diagnosea/Submarine.Api/issues/113). 
 
 **Challenges**
@@ -75,3 +60,8 @@ Needing description.
 
 ### Testing MongoDB via Mongo2Go
 Needing description.
+
+## User Authentication
+https://github.com/Diagnosea/Submarine.Api/projects/1
+
+## Detailing Livestock
