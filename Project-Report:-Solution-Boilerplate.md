@@ -49,10 +49,16 @@ Needing description.
 # Domain Abstractions via MediatR
 Needing description.
 
-**Challenges**
-- Subquerying concept when you have complex operations you don't want to keep repeating queries for. Added Instructor concept.
-- Don't want to use Queries/Commands in API layer so instead use DTOs and keep MediatR concentrated in those instructors.
-- Finding a common way to initialise the queries/commands in the individual domain libraries.
+## Challenges
+
+### Calling Handlers in Handlers
+Subquerying concept when you have complex operations you don't want to keep repeating queries for. Added Instructor concept.
+
+### Queries/Commands in API Layer
+Don't want to use Queries/Commands in API layer so instead use DTOs and keep MediatR concentrated in those instructors.
+
+### Initialising Queries/Commands From Separate Assemblies
+Finding a common way to initialise the queries/commands in the individual domain libraries.
 
 # Data Access by MongoDB Driver
 Needing description.
