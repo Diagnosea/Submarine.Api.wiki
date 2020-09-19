@@ -36,9 +36,6 @@ namespace Diagnosea.Submarine.Api.Controllers
         [ProducesResponseType(StatusCodes.Status200OK)]
         [ProducesResponseType(StatusCodes.Status400BadRequest)]
         [ProducesResponseType(StatusCodes.Status404NotFound)]
-        [SwaggerResponse(StatusCodes.Status200OK, Type = typeof(UserResponse))]
-        [SwaggerResponse(StatusCodes.Status400BadRequest, Type = typeof(ExceptionResponse))]
-        [SwaggerResponse(StatusCodes.Status404NotFound, Type = typeof(ExceptionResponse))]
         public async Task<IActionResult> GetUserAsync([FromRoute] GetUserRequest request, CancellationToken token)
         {
             var user = await _userInstructor.GetAsync(request.UserId, token);
