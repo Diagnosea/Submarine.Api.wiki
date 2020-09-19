@@ -12,41 +12,6 @@ Set up parts of the stack such as:
 
 Used to provide a presentation layer with an MVC-style layout that enables you to easily create new endpoints, accept request data in a variety of ways, and a dependency injection container for loading up all your services.
 
-```
-namespace Diagnosea.Submarine.Api.Controllers
-{
-    [ApiController]
-    [SubmarineAuthorize]
-    [Route("v{version:apiVersion}/" + RouteConstants.User.Base)]
-    public class UserController : ControllerBase
-    {
-        private readonly IUserInstructor _userInstructor;
-
-        public UserController(IUserInstructor userInstructor)
-        {
-            _userInstructor = userInstructor;
-        }
-        
-        /// <summary>
-        /// Get a user by their ID.
-        /// </summary>
-        [ActionName(nameof(GetUserAsync))]
-        [HttpGet("{userId}")]
-        [SubmarineAuthorize(UserRole.Administrator)]
-        [ProducesResponseType(StatusCodes.Status200OK)]
-        [ProducesResponseType(StatusCodes.Status400BadRequest)]
-        [ProducesResponseType(StatusCodes.Status404NotFound)]
-        public async Task<IActionResult> GetUserAsync([FromRoute] GetUserRequest request, CancellationToken token)
-        {
-            var user = await _userInstructor.GetAsync(request.UserId, token);
-            return Ok(user.ToResponse());
-        }
-    }
-}
-```
-
-**Challenges**
-List challenges you faced here.
 
 ### Swagger via Swashbuckle.NET
 
@@ -57,53 +22,32 @@ Provide a generated set of documentation for all the available endpoint; allowin
 
 ``
 
-**Challenges**
-List challenges you faced here.
-
 ### Authentication via JWT
+
+<img src="https://logodix.com/logo/1989600.png" height="100" alt=".NET Core Logo" />
+
 Needing description.
 
-**Challenges**
-List challenges you faced here.
-
 ### JSON Serialization/Deserialization via JSON.NET (Newtonsoft)
-Though I would've preferred to use Microsoft's own `System.Text.Json` library, it does not fully support serializing dictionary keys deep enough to handle model state and it will [will require investigation in the near future](https://github.com/Diagnosea/Submarine.Api/issues/113). 
 
-**Challenges**
-List challenges you faced here.
+<img src="https://github.com/JamesNK/Newtonsoft.Json/raw/master/Doc/icons/logo.jpg" height="100" alt=".NET Core Logo" />
+
+Though I would've preferred to use Microsoft's own `System.Text.Json` library, it does not fully support serializing dictionary keys deep enough to handle model state and it will [will require investigation in the near future](https://github.com/Diagnosea/Submarine.Api/issues/113). 
 
 ### Dependency Injection via Microsoft Extension
 Needing description.
 
-**Challenges**
-List challenges you faced here.
-
 ### Domain Abstractions via MediatR
 Needing description.
-
-**Challenges**
-List challenges you faced here.
 
 ### Data Access by MongoDB Driver
 Needing description.
 
-**Challenges**
-List challenges you faced here.
-
 ### Testing via NUnit
 Used to capture testing units for integration and unit tests. It often involves setting up some form of the test fixture, so its place in this milestone is mostly finding a middle ground when you've got various types of tests running asynchronously.
-
-**Challenges**
-List challenges you faced here.
 
 ### Mocking via Moq
 Needing description.
 
-**Challenges**
-List challenges you faced here.
-
 ### Testing MongoDB via Mongo2Go
 Needing description.
-
-**Challenges**
-List challenges you faced here.
