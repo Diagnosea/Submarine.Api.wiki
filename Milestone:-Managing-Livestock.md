@@ -1,0 +1,7 @@
+Submarine's initial goal is to provide a way for people to manage their livestock such as fish, coral, plants, and more. This stage also involves much of the time-consuming boilerplate to begin with a working application that we can create users and associate information with their credentials.
+
+# Projects Involved
+We currently expect to have several projects covered by this particular milestone because there is a lot of concepts I wish to lay the ground work that will be important later.
+
+## Setting Up Project Boilerplate
+https://github.com/Diagnosea/Submarine.Api/projects/10
