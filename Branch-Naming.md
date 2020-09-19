@@ -10,6 +10,6 @@ Full branch-naming is as follows:
 - Authentication feature-related changes will be prefixed with `auth/SUBAPI-{issue number}`.
 - Osmosis feature-related changes will be prefixed with `osmosis/SUBAPI-{issue number}`.
 - Licensing feature-related changes will be prefixed with `licensing/SUBAPI-{issue-number}`.
-
+- Bugs will be prefixed with `bug/SUBAPI-{issue-number}`.
 
 **If you ever, under any circumstances, need to commit directly to `master`, please use SUBAPI-X as your commit prefix.**
