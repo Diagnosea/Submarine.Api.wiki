@@ -53,14 +53,24 @@ Needing description.
 ### Domain Abstractions via MediatR
 Needing description.
 
+**Challenges**
+- Subquerying concept when you have complex operations you don't want to keep repeating queries for. Added Instructor concept.
+- Don't want to use Queries/Commands in API layer so instead use DTOs and keep MediatR concentrated in those instructors.
+
 ### Data Access by MongoDB Driver
 Needing description.
+
+**Challenges**
+- Enum strings.
 
 ### Testing via NUnit
 Used to capture testing units for integration and unit tests. It often involves setting up some form of the test fixture, so its place in this milestone is mostly finding a middle ground when you've got various types of tests running asynchronously.
 
 ### Mocking via Moq
 Needing description.
+
+**Challenges**
+- Mocking IMediator was repetitive. Added extensions.
 
 ### Testing MongoDB via Mongo2Go
 Needing description.
