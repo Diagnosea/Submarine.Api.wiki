@@ -7,10 +7,61 @@ We currently expect to have several projects covered by this particular mileston
 Set up parts of the stack such as:
 
 ### API-First REST via ASP.NET Core (Web API/MVC)
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/.NET_Core_Logo.svg" height="100" alt=".NET Core Logo" />
+
 Used to provide a presentation layer with an MVC-style layout that enables you to easily create new endpoints, accept request data in a variety of ways, and a dependency injection container for loading up all your services.
 
+```
+namespace Diagnosea.Submarine.Api.Controllers
+{
+    [ApiController]
+    [SubmarineAuthorize]
+    [Route("v{version:apiVersion}/" + RouteConstants.User.Base)]
+    public class UserController : ControllerBase
+    {
+        private readonly IUserInstructor _userInstructor;
+
+        public UserController(IUserInstructor userInstructor)
+        {
+            _userInstructor = userInstructor;
+        }
+        
+        /// <summary>
+        /// Get a user by their ID.
+        /// </summary>
+        [ActionName(nameof(GetUserAsync))]
+        [HttpGet("{userId}")]
+        [SubmarineAuthorize(UserRole.Administrator)]
+        [ProducesResponseType(StatusCodes.Status200OK)]
+        [ProducesResponseType(StatusCodes.Status400BadRequest)]
+        [ProducesResponseType(StatusCodes.Status404NotFound)]
+        [SwaggerResponse(StatusCodes.Status200OK, Type = typeof(UserResponse))]
+        [SwaggerResponse(StatusCodes.Status400BadRequest, Type = typeof(ExceptionResponse))]
+        [SwaggerResponse(StatusCodes.Status404NotFound, Type = typeof(ExceptionResponse))]
+        public async Task<IActionResult> GetUserAsync([FromRoute] GetUserRequest request, CancellationToken token)
+        {
+            var user = await _userInstructor.GetAsync(request.UserId, token);
+            return Ok(user.ToResponse());
+        }
+    }
+}
+```
+
+**Challenges**
+List challenges you faced here.
+
 ### Swagger via Swashbuckle.NET
+
+<img src="https://static1.smartbear.co/swagger/media/assets/images/swagger_logo.svg" height="100" alt=".NET Core Logo" />
+
+
 Provide a generated set of documentation for all the available endpoint; allowing you to authorize through the provided UI and send your own requests. With enough tinkering, you can use summary XML comments to appear, add various examples for the many responses, and even remove customise the documentation programmatically.
+
+``
+
+**Challenges**
+List challenges you faced here.
 
 ### Authentication via JWT
 Needing description.
