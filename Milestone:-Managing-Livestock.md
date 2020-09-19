@@ -23,6 +23,7 @@ Needing description.
 
 - Having to create another set of settings for ExceptionHandlingMiddleware.
 - Finding a way to validate if the JWT is valid for a particular resource.
+- Swagger displays all schemas at the bottom of the page with the full namespace, which isn't very useful.
 
 ### JSON Serialization/Deserialization via Newtonsoft
 Though I would've preferred to use Microsoft's own `System.Text.Json` library, it does not fully support serializing dictionary keys deep enough to handle model state and it will [will require investigation in the near future](https://github.com/Diagnosea/Submarine.Api/issues/113). 
