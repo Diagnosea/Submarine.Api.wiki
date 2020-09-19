@@ -35,6 +35,7 @@ Needing description.
 
 - Initially your field names are serialized in PascalCase. You need to add the `CamelCaseNamingStrategy` to your setup.
 - Having to create another set of settings for ExceptionHandlingMiddleware.
+- Finding a way to validate if the JWT is valid for a particular resource.
 
 ### JSON Serialization/Deserialization via JSON.NET (Newtonsoft)
 
