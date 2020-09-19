@@ -12,6 +12,9 @@ Set up parts of the stack such as:
 
 Used to provide a presentation layer with an MVC-style layout that enables you to easily create new endpoints, accept request data in a variety of ways, and a dependency injection container for loading up all your services.
 
+**Challenges**
+- Having to handle various types of responses. Instead created middleware and threw exceptions it'll handle with a mapping.
+
 
 ### Swagger via Swashbuckle.NET
 
@@ -27,6 +30,11 @@ Provide a generated set of documentation for all the available endpoint; allowin
 <img src="https://logodix.com/logo/1989600.png" height="100" alt=".NET Core Logo" />
 
 Needing description.
+
+**Challenges**
+
+- Initially your field names are serialized in PascalCase. You need to add the `CamelCaseNamingStrategy` to your setup.
+- Having to create another set of settings for ExceptionHandlingMiddleware.
 
 ### JSON Serialization/Deserialization via JSON.NET (Newtonsoft)
 
