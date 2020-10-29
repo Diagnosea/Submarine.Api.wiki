@@ -11,5 +11,6 @@ Full branch-naming is as follows:
 - Osmosis feature-related changes will be prefixed with `osmosis/SUBAPI-{issue number}`.
 - Licensing feature-related changes will be prefixed with `licensing/SUBAPI-{issue-number}`.
 - Bugs will be prefixed with `bug/SUBAPI-{issue-number}`.
+- POC branches will be prefixed with `poc/SUBAPI-{issue-number}`. These branches will typically be used for sorting out technical debt or proofing concepts we're not sure on yet.
 
 **If you ever, under any circumstances, need to commit directly to `master`, please use SUBAPI-X as your commit prefix.**
