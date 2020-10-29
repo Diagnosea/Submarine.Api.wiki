@@ -1,6 +1,6 @@
 Full branch-naming is as follows:
 
-- Project establishment branches will be prefixed with `establishment/SUBAPI-{issue number}`.
+- Project establishment/boilerplate branches will be prefixed with `boilerplate/SUBAPI-{issue number}`.
 - Inventory feature-related changes will be prefixed with `inventory/SUBAPI-{issue number}`.
 - Tank summary feature-related changes will be prefixed with `tank/SUBAPI-{issue number}`.
 - Dosing feature-related changes will be prefixed with `dosing/SUBAPI-{issue number}`.
