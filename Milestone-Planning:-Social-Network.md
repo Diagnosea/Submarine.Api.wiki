@@ -1,0 +1,1 @@
+One of the major goals of the Diagnosea project is provide a centralised social network where aquarium hobbyists can socialise with fellow keepers - ask questions, share their equipment and setups, raise polls, and more. 
